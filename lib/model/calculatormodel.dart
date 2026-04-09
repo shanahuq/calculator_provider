@@ -41,7 +41,7 @@ class Calculatormodel with ChangeNotifier {
         userInput = userInput.substring(1);
       }
       else {
-        userInput = '$userInput';
+        userInput = '-$userInput';
       }
     }
   }
